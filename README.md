@@ -36,12 +36,12 @@
 
 | Product | Stack & Architecture | Live Link |
 | :--- | :--- | :--- |
-| **Interactive CV & Live Lab** | Pure ES6+, HTML5, CSS3, IndexedDB, Web Audio, PWA | [devmid0.github.io/Portofolio](https://devmid0.github.io/Portofolio/) |
+| **Interactive CV & Live Lab** | Pure ES6+, HTML5, CSS3, IndexedDB, Web Audio, PWA | [devmid0.github.io/Portofolio](https://devmid0.github.io/Portofolio/) · [Repo](https://github.com/devmid0/Portofolio) |
 | **Siraj — Quran & Adhkar** | Signed Android APK + Installable Web App (~110 MB offline Mushaf) | [siraj-download.pages.dev](https://siraj-download.pages.dev) |
-| **Mehrab — Islamic Companion** | Hybrid Android WebView · Free, zero ads, **100+ installs** | [Google Play · Alfy Labs](https://play.google.com/store/apps/details?id=com.devmido.mehrab) |
+| **Mehrab — Islamic Companion** | Hybrid Android WebView · Free, zero ads, **100+ installs** | [Google Play](https://play.google.com/store/apps/details?id=com.devmido.mehrab) · [Repo](https://github.com/devmid0/Mehrab) |
 | **Sadqa Bot — Auto Publisher** | GitHub Actions video rendering + Meta Graph API (112-post rolling 28-day queue) | Autonomous Production Pipeline |
-| **Tarteeb — Local Dashboard** | Offline-first task & habit tracking built on `IndexedDB` | [Try Live in CV Lab](https://devmid0.github.io/Portofolio/#lab-section) |
-| **Fitnessawy — Workout Log** | Responsive custom training splits packaged as an Android test build | [Try Live in CV Lab](https://devmid0.github.io/Portofolio/#lab-section) |
+| **Tarteeb — Local Dashboard** | Offline-first task & habit tracking built on `IndexedDB` | [Repo](https://github.com/devmid0/Tarteeb) · [Live Sandbox](https://devmid0.github.io/Portofolio/#lab-section) |
+| **Fitnessawy — Workout Log** | Responsive custom training splits packaged as an Android test build | [Repo](https://github.com/devmid0/Fitnessawy) · [Live Sandbox](https://devmid0.github.io/Portofolio/#lab-section) |
 
 <br />
 
