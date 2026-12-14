@@ -17,9 +17,9 @@
     .cta-mono { font: 700 12px 'Consolas', 'Courier New', monospace; fill: #10B981; }
   </style>
   <rect x="1" y="1" width="1198" height="122" rx="18" fill="url(#ctaBg)" stroke="rgba(229,169,60,0.42)" stroke-width="1.5"/>
-  <text x="36" y="34" class="cta-mono">INTERACTIVE CV &amp; LIVING PRODUCT LAB  //  TEST-DRIVE ALL 6 APPS LIVE</text>
+  <text x="36" y="34" class="cta-mono">INTERACTIVE CV &amp; LIVING PRODUCT LAB  //  TEST-DRIVE EVERY APP LIVE</text>
   <text x="36" y="68" class="cta-h">Don't just read my resume — test-drive my apps inside my interactive CV.</text>
-  <text x="36" y="96" class="cta-p">Real Mushaf page-turn · Live 112-post Sadqa Bot simulator · Working IndexedDB Tarteeb · Recruiter Fit Matcher</text>
+  <text x="36" y="96" class="cta-p">Mehrab Mushaf &amp; Tasbih · Live 112-post Sadqa Bot simulator · Working IndexedDB Tarteeb · Recruiter Fit Matcher</text>
 
   <rect x="896" y="36" width="268" height="52" rx="13" fill="url(#btnGold)"/>
   <text x="926" y="67" class="cta-btn">LAUNCH INTERACTIVE CV  →</text>

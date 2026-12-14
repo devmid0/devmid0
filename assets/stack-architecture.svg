@@ -1,59 +1,49 @@
 <svg width="1200" height="215" viewBox="0 0 1200 215" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     .eyebrow { font: 700 12px 'Consolas', 'Courier New', monospace; fill: #E5A93C; letter-spacing: 2px; }
-    .col-title { font: 800 15px 'Segoe UI', -apple-system, sans-serif; fill: #F8FAFC; }
-    .item { font: 600 12.5px 'Consolas', 'Courier New', monospace; fill: #CBD5E1; }
+    .col-title { font: 800 16px 'Segoe UI', -apple-system, sans-serif; fill: #F8FAFC; }
+    .item { font: 600 13px 'Consolas', 'Courier New', monospace; fill: #CBD5E1; }
   </style>
 
-  <text x="6" y="20" class="eyebrow">02 // ENGINEERING &amp; DESIGN ARCHITECTURE</text>
+  <text x="6" y="20" class="eyebrow">02 // ENGINEERING ARCHITECTURE</text>
 
   <!-- Pillar 1 -->
-  <rect x="2" y="36" width="228" height="172" rx="14" fill="#0D121D" stroke="rgba(56,189,248,0.32)"/>
-  <circle cx="22" cy="58" r="5" fill="#38BDF8"/>
-  <text x="36" y="63" class="col-title">Development</text>
-  <text x="18" y="94" class="item">▸ JavaScript (ES6+)</text>
-  <text x="18" y="118" class="item">▸ HTML5 &amp; CSS3</text>
-  <text x="18" y="142" class="item">▸ Responsive Layout</text>
-  <text x="18" y="166" class="item">▸ Dark-Mode UI</text>
-  <text x="18" y="190" class="item">▸ PWA / ServiceWorker</text>
+  <rect x="2" y="36" width="286" height="172" rx="14" fill="#0D121D" stroke="rgba(56,189,248,0.34)"/>
+  <circle cx="24" cy="58" r="5" fill="#38BDF8"/>
+  <text x="38" y="63" class="col-title">Development</text>
+  <text x="20" y="94" class="item">▸ JavaScript (ES6+)</text>
+  <text x="20" y="118" class="item">▸ HTML5 &amp; CSS3</text>
+  <text x="20" y="142" class="item">▸ Responsive Layout</text>
+  <text x="20" y="166" class="item">▸ Dark-Mode UI</text>
+  <text x="20" y="190" class="item">▸ PWA / ServiceWorker</text>
 
   <!-- Pillar 2 -->
-  <rect x="244" y="36" width="228" height="172" rx="14" fill="#0D121D" stroke="rgba(229,169,60,0.32)"/>
-  <circle cx="264" cy="58" r="5" fill="#E5A93C"/>
-  <text x="278" y="63" class="col-title">Apps &amp; Data</text>
-  <text x="260" y="94" class="item">▸ Android WebView</text>
-  <text x="260" y="118" class="item">▸ APK Build &amp; Sign</text>
-  <text x="260" y="142" class="item">▸ Google Play Store</text>
-  <text x="260" y="166" class="item">▸ Firebase Firestore</text>
-  <text x="260" y="190" class="item">▸ IndexedDB Offline</text>
+  <rect x="306" y="36" width="286" height="172" rx="14" fill="#0D121D" stroke="rgba(229,169,60,0.34)"/>
+  <circle cx="328" cy="58" r="5" fill="#E5A93C"/>
+  <text x="342" y="63" class="col-title">Apps &amp; Data</text>
+  <text x="324" y="94" class="item">▸ Android WebView Apps</text>
+  <text x="324" y="118" class="item">▸ APK Build &amp; Signing</text>
+  <text x="324" y="142" class="item">▸ Google Play Publishing</text>
+  <text x="324" y="166" class="item">▸ Firebase (Firestore/RTDB)</text>
+  <text x="324" y="190" class="item">▸ IndexedDB Offline</text>
 
   <!-- Pillar 3 -->
-  <rect x="486" y="36" width="228" height="172" rx="14" fill="#0D121D" stroke="rgba(16,185,129,0.32)"/>
-  <circle cx="506" cy="58" r="5" fill="#10B981"/>
-  <text x="520" y="63" class="col-title">Automation</text>
-  <text x="502" y="94" class="item">▸ GitHub Actions CI</text>
-  <text x="502" y="118" class="item">▸ Meta Graph API</text>
-  <text x="502" y="142" class="item">▸ Cron Video Render</text>
-  <text x="502" y="166" class="item">▸ Rolling Queues</text>
-  <text x="502" y="190" class="item">▸ Zero-Touch Bots</text>
+  <rect x="610" y="36" width="286" height="172" rx="14" fill="#0D121D" stroke="rgba(16,185,129,0.34)"/>
+  <circle cx="632" cy="58" r="5" fill="#10B981"/>
+  <text x="646" y="63" class="col-title">Automation</text>
+  <text x="628" y="94" class="item">▸ GitHub Actions CI</text>
+  <text x="628" y="118" class="item">▸ Meta Graph API</text>
+  <text x="628" y="142" class="item">▸ Scheduled Publishing</text>
+  <text x="628" y="166" class="item">▸ Rolling Queue Engines</text>
+  <text x="628" y="190" class="item">▸ Zero-Touch Pipelines</text>
 
   <!-- Pillar 4 -->
-  <rect x="728" y="36" width="228" height="172" rx="14" fill="#0D121D" stroke="rgba(249,115,22,0.32)"/>
-  <circle cx="748" cy="58" r="5" fill="#F97316"/>
-  <text x="762" y="63" class="col-title">Tooling</text>
-  <text x="744" y="94" class="item">▸ Git &amp; GitHub</text>
-  <text x="744" y="118" class="item">▸ Cloudflare Pages</text>
-  <text x="744" y="142" class="item">▸ GitHub Pages</text>
-  <text x="744" y="166" class="item">▸ AI-Assisted Dev</text>
-  <text x="744" y="190" class="item">▸ Rapid Prototyping</text>
-
-  <!-- Pillar 5 -->
-  <rect x="970" y="36" width="228" height="172" rx="14" fill="#0D121D" stroke="rgba(167,139,250,0.32)"/>
-  <circle cx="990" cy="58" r="5" fill="#A78BFA"/>
-  <text x="1004" y="63" class="col-title">Brand Design</text>
-  <text x="986" y="94" class="item">▸ Visual Identity</text>
-  <text x="986" y="118" class="item">▸ Logo Systems</text>
-  <text x="986" y="142" class="item">▸ Campaign Banners</text>
-  <text x="986" y="166" class="item">▸ Social Creatives</text>
-  <text x="986" y="190" class="item">▸ Print Typography</text>
+  <rect x="914" y="36" width="284" height="172" rx="14" fill="#0D121D" stroke="rgba(249,115,22,0.34)"/>
+  <circle cx="936" cy="58" r="5" fill="#F97316"/>
+  <text x="950" y="63" class="col-title">Tooling</text>
+  <text x="932" y="94" class="item">▸ Git &amp; GitHub</text>
+  <text x="932" y="118" class="item">▸ Cloudflare Pages</text>
+  <text x="932" y="142" class="item">▸ GitHub Pages</text>
+  <text x="932" y="166" class="item">▸ AI-Assisted Dev</text>
+  <text x="932" y="190" class="item">▸ Rapid Prototyping</text>
 </svg>
