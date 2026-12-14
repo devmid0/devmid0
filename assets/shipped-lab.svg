@@ -1,0 +1,59 @@
+<svg width="1200" height="310" viewBox="0 0 1200 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .eyebrow { font: 700 12px 'Consolas', 'Courier New', monospace; fill: #E5A93C; letter-spacing: 2px; }
+    .card-title { font: 800 18px 'Segoe UI', -apple-system, sans-serif; fill: #F8FAFC; }
+    .card-badge { font: 700 11px 'Consolas', 'Courier New', monospace; }
+    .card-desc { font: 500 13px 'Segoe UI', -apple-system, sans-serif; fill: #94A3B8; }
+    .card-tag { font: 600 11px 'Consolas', 'Courier New', monospace; fill: #CBD5E1; }
+  </style>
+
+  <text x="6" y="20" class="eyebrow">01 // SHIPPED PRODUCTS &amp; LIVE SYSTEMS</text>
+
+  <!-- Card 1: Siraj -->
+  <rect x="2" y="36" width="384" height="124" rx="16" fill="#0D121D" stroke="rgba(229,169,60,0.38)" stroke-width="1.3"/>
+  <rect x="20" y="54" width="146" height="22" rx="11" fill="rgba(229,169,60,0.16)"/>
+  <text x="30" y="69" class="card-badge" fill="#E5A93C">APK + WEB APP · 2026</text>
+  <text x="20" y="102" class="card-title">Siraj — Quran &amp; Adhkar</text>
+  <text x="20" y="124" class="card-desc">Real page-turn Mushaf, tafsir, adhan alerts</text>
+  <text x="20" y="144" class="card-tag">110 MB full offline engine · Signed APK &amp; PWA</text>
+
+  <!-- Card 2: Sadqa Bot -->
+  <rect x="408" y="36" width="384" height="124" rx="16" fill="#0D121D" stroke="rgba(16,185,129,0.38)" stroke-width="1.3"/>
+  <rect x="426" y="54" width="194" height="22" rx="11" fill="rgba(16,185,129,0.16)"/>
+  <text x="436" y="69" class="card-badge" fill="#34D399">GITHUB ACTIONS · GRAPH API</text>
+  <text x="426" y="102" class="card-title">Sadqa Bot — Auto Publisher</text>
+  <text x="426" y="124" class="card-desc">Zero-touch Quran verse video pipeline every 6h</text>
+  <text x="426" y="144" class="card-tag">28-day rolling queue · 112 scheduled posts</text>
+
+  <!-- Card 3: Mehrab -->
+  <rect x="814" y="36" width="384" height="124" rx="16" fill="#0D121D" stroke="rgba(56,189,248,0.38)" stroke-width="1.3"/>
+  <rect x="832" y="54" width="190" height="22" rx="11" fill="rgba(56,189,248,0.16)"/>
+  <text x="842" y="69" class="card-badge" fill="#38BDF8">GOOGLE PLAY · 100+ INSTALLS</text>
+  <text x="832" y="102" class="card-title">Mehrab — Islamic Companion</text>
+  <text x="832" y="124" class="card-desc">Quran, adhkar &amp; location prayer times, zero ads</text>
+  <text x="832" y="144" class="card-tag">Lean Android WebView container · Alfy Labs</text>
+
+  <!-- Card 4: Tarteeb -->
+  <rect x="2" y="178" width="384" height="124" rx="16" fill="#0D121D" stroke="rgba(245,158,11,0.35)" stroke-width="1.3"/>
+  <rect x="20" y="196" width="150" height="22" rx="11" fill="rgba(245,158,11,0.15)"/>
+  <text x="30" y="211" class="card-badge" fill="#FBBF24">INDEXEDDB · OFFLINE</text>
+  <text x="20" y="244" class="card-title">Tarteeb — Local Dashboard</text>
+  <text x="20" y="266" class="card-desc">Daily tasks &amp; habit streaks stored on device</text>
+  <text x="20" y="286" class="card-tag">Custom IndexedDB layer · Distraction-free UI</text>
+
+  <!-- Card 5: Fitnessawy -->
+  <rect x="408" y="178" width="384" height="124" rx="16" fill="#0D121D" stroke="rgba(249,115,22,0.35)" stroke-width="1.3"/>
+  <rect x="426" y="196" width="176" height="22" rx="11" fill="rgba(249,115,22,0.15)"/>
+  <text x="436" y="211" class="card-badge" fill="#FB923C">WEB · ANDROID TEST BUILD</text>
+  <text x="426" y="244" class="card-title">Fitnessawy — Workout Log</text>
+  <text x="426" y="266" class="card-desc">Responsive workout tracker with custom splits</text>
+  <text x="426" y="286" class="card-tag">Thumb-friendly UI · Packaged Android build</text>
+
+  <!-- Card 6: Interactive CV & Brand Design -->
+  <rect x="814" y="178" width="384" height="124" rx="16" fill="#0D121D" stroke="rgba(167,139,250,0.4)" stroke-width="1.3"/>
+  <rect x="832" y="196" width="194" height="22" rx="11" fill="rgba(167,139,250,0.16)"/>
+  <text x="842" y="211" class="card-badge" fill="#C4B5FD">BRAND IDENTITY &amp; LIVE CV</text>
+  <text x="832" y="244" class="card-title">Interactive CV &amp; Design</text>
+  <text x="832" y="266" class="card-desc">Logos (Sadqa Bot), social creatives &amp; live lab</text>
+  <text x="832" y="286" class="card-tag">devmid0.github.io/Portofolio · Live sandboxes</text>
+</svg>
