@@ -1,43 +1,41 @@
 <svg width="1200" height="310" viewBox="0 0 1200 310" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .eyebrow { font: 700 12px 'Consolas', 'Courier New', monospace; fill: #E5A93C; letter-spacing: 2px; }
-    .card-title { font: 800 19px 'Segoe UI', -apple-system, sans-serif; fill: #F8FAFC; }
-    .card-badge { font: 700 11px 'Consolas', 'Courier New', monospace; }
-    .card-desc { font: 500 13.5px 'Segoe UI', -apple-system, sans-serif; fill: #94A3B8; }
-    .card-tag { font: 600 11.5px 'Consolas', 'Courier New', monospace; fill: #CBD5E1; }
+    .serif { font-family: 'Newsreader', Georgia, 'Times New Roman', serif; }
+    .sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
   </style>
 
-  <text x="6" y="20" class="eyebrow">01 // SHIPPED PRODUCTS &amp; LIVE SYSTEMS</text>
+  <text x="4" y="20" class="mono" font-size="12" font-weight="500" letter-spacing="1.6" fill="#60A5FA">01 · SELECTED WORK</text>
 
-  <!-- Card 1: Mehrab (Unified Flagship) -->
-  <rect x="2" y="36" width="586" height="124" rx="16" fill="#0D121D" stroke="rgba(229,169,60,0.42)" stroke-width="1.3"/>
-  <rect x="22" y="54" width="232" height="22" rx="11" fill="rgba(229,169,60,0.16)"/>
-  <text x="32" y="69" class="card-badge" fill="#E5A93C">GOOGLE PLAY · 100+ INSTALLS · APR 2026</text>
-  <text x="22" y="102" class="card-title">Mehrab — Quran, Adhkar &amp; Islamic Companion</text>
-  <text x="22" y="124" class="card-desc">Real page-turn ~110 MB offline Mushaf, tafsir, reciters &amp; adhan alerts</text>
-  <text x="22" y="144" class="card-tag">Hybrid Android WebView · Free &amp; zero ads · Alfy Labs</text>
+  <!-- Card 1: Mehrab -->
+  <rect x="2" y="36" width="586" height="124" rx="12" fill="#1A1A18" stroke="#292926" stroke-width="1.25"/>
+  <rect x="24" y="54" width="242" height="22" rx="11" fill="rgba(96,165,250,0.14)"/>
+  <text x="35" y="69" class="mono" font-size="11" font-weight="500" fill="#60A5FA">GOOGLE PLAY · 100+ INSTALLS · APR 2026</text>
+  <text x="24" y="102" class="serif" font-size="21" font-weight="500" fill="#F4F3EF">Mehrab — Quran, Adhkar &amp; Companion</text>
+  <text x="24" y="125" class="sans" font-size="13.5" fill="#A6A49C">Real page-turn ~110 MB offline Mushaf, tafsir, reciters &amp; adhan alerts.</text>
+  <text x="24" y="146" class="mono" font-size="11.5" fill="#8B8980">Android WebView · Free &amp; zero ads · Alfy Labs</text>
 
   <!-- Card 2: Sadqa Bot -->
-  <rect x="612" y="36" width="586" height="124" rx="16" fill="#0D121D" stroke="rgba(16,185,129,0.4)" stroke-width="1.3"/>
-  <rect x="632" y="54" width="194" height="22" rx="11" fill="rgba(16,185,129,0.16)"/>
-  <text x="642" y="69" class="card-badge" fill="#34D399">GITHUB ACTIONS · GRAPH API</text>
-  <text x="632" y="102" class="card-title">Sadqa Bot — Automated Facebook Publishing</text>
-  <text x="632" y="124" class="card-desc">Zero-touch Quran verse video pipeline posting every 6 hours</text>
-  <text x="632" y="144" class="card-tag">28-day rolling queue · 112 scheduled posts · 2 alternating reciters</text>
+  <rect x="612" y="36" width="586" height="124" rx="12" fill="#1A1A18" stroke="#292926" stroke-width="1.25"/>
+  <rect x="634" y="54" width="194" height="22" rx="11" fill="rgba(52,211,153,0.13)"/>
+  <text x="645" y="69" class="mono" font-size="11" font-weight="500" fill="#34D399">GITHUB ACTIONS · GRAPH API</text>
+  <text x="634" y="102" class="serif" font-size="21" font-weight="500" fill="#F4F3EF">Sadqa Bot — Automated Publishing</text>
+  <text x="634" y="125" class="sans" font-size="13.5" fill="#A6A49C">Unattended Quran verse video pipeline posting every 6 hours.</text>
+  <text x="634" y="146" class="mono" font-size="11.5" fill="#8B8980">28-day rolling queue · 112 scheduled posts · 2 reciters</text>
 
   <!-- Card 3: Tarteeb -->
-  <rect x="2" y="178" width="586" height="124" rx="16" fill="#0D121D" stroke="rgba(56,189,248,0.38)" stroke-width="1.3"/>
-  <rect x="22" y="196" width="150" height="22" rx="11" fill="rgba(56,189,248,0.16)"/>
-  <text x="32" y="211" class="card-badge" fill="#38BDF8">INDEXEDDB · OFFLINE</text>
-  <text x="22" y="244" class="card-title">Tarteeb — Local-First Personal Dashboard</text>
-  <text x="22" y="266" class="card-desc">Daily task entry &amp; habit streaks stored locally with no connection needed</text>
-  <text x="22" y="286" class="card-tag">Custom IndexedDB storage layer · Distraction-free dark UI</text>
+  <rect x="2" y="178" width="586" height="124" rx="12" fill="#1A1A18" stroke="#292926" stroke-width="1.25"/>
+  <rect x="24" y="196" width="148" height="22" rx="11" fill="rgba(251,191,36,0.13)"/>
+  <text x="35" y="211" class="mono" font-size="11" font-weight="500" fill="#FBBF24">INDEXEDDB · OFFLINE</text>
+  <text x="24" y="244" class="serif" font-size="21" font-weight="500" fill="#F4F3EF">Tarteeb — Local-First Dashboard</text>
+  <text x="24" y="267" class="sans" font-size="13.5" fill="#A6A49C">Daily tasks and habit streaks persisted locally with no connection needed.</text>
+  <text x="24" y="288" class="mono" font-size="11.5" fill="#8B8980">IndexedDB storage layer · Distraction-free dark UI</text>
 
   <!-- Card 4: Fitnessawy -->
-  <rect x="612" y="178" width="586" height="124" rx="16" fill="#0D121D" stroke="rgba(249,115,22,0.38)" stroke-width="1.3"/>
-  <rect x="632" y="196" width="176" height="22" rx="11" fill="rgba(249,115,22,0.16)"/>
-  <text x="642" y="211" class="card-badge" fill="#FB923C">WEB · ANDROID TEST BUILD</text>
-  <text x="632" y="244" class="card-title">Fitnessawy — Workout Routine Tracker</text>
-  <text x="632" y="266" class="card-desc">Responsive workout logging with custom Push/Pull/Legs training splits</text>
-  <text x="632" y="286" class="card-tag">Thumb-friendly UI · Packaged into an Android test build</text>
+  <rect x="612" y="178" width="586" height="124" rx="12" fill="#1A1A18" stroke="#292926" stroke-width="1.25"/>
+  <rect x="634" y="196" width="180" height="22" rx="11" fill="rgba(251,146,60,0.13)"/>
+  <text x="645" y="211" class="mono" font-size="11" font-weight="500" fill="#FB923C">WEB · ANDROID TEST BUILD</text>
+  <text x="634" y="244" class="serif" font-size="21" font-weight="500" fill="#F4F3EF">Fitnessawy — Workout Routine Tracker</text>
+  <text x="634" y="267" class="sans" font-size="13.5" fill="#A6A49C">Responsive workout logging with custom Push/Pull/Legs training splits.</text>
+  <text x="634" y="288" class="mono" font-size="11.5" fill="#8B8980">Mobile-first UI · Packaged into an Android test build</text>
 </svg>
