@@ -19,11 +19,11 @@
   <!-- Pillar 2 -->
   <rect x="306" y="36" width="286" height="172" rx="12" fill="#1A1A18" stroke="#292926" stroke-width="1.25"/>
   <rect x="324" y="52" width="9" height="9" rx="2" fill="#FBBF24"/>
-  <text x="342" y="61" class="sans" font-size="15" font-weight="700" fill="#F4F3EF">Apps &amp; Data</text>
-  <text x="324" y="93" class="mono" font-size="12.5" fill="#B5B3AA">Android WebView apps</text>
-  <text x="324" y="117" class="mono" font-size="12.5" fill="#B5B3AA">APK build &amp; signing</text>
-  <text x="324" y="141" class="mono" font-size="12.5" fill="#B5B3AA">Google Play publishing</text>
-  <text x="324" y="165" class="mono" font-size="12.5" fill="#B5B3AA">Firebase (Firestore/RTDB)</text>
+  <text x="342" y="61" class="sans" font-size="15" font-weight="700" fill="#F4F3EF">Backend &amp; Data</text>
+  <text x="324" y="93" class="mono" font-size="12.5" fill="#B5B3AA">Node.js &amp; SQLite</text>
+  <text x="324" y="117" class="mono" font-size="12.5" fill="#B5B3AA">Supabase &amp; Firebase</text>
+  <text x="324" y="141" class="mono" font-size="12.5" fill="#B5B3AA">Android WebView apps</text>
+  <text x="324" y="165" class="mono" font-size="12.5" fill="#B5B3AA">Google Play &amp; APK sign</text>
   <text x="324" y="189" class="mono" font-size="12.5" fill="#B5B3AA">IndexedDB offline</text>
 
   <!-- Pillar 3 -->

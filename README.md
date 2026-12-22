@@ -10,8 +10,11 @@
   <a href="https://devmid0.github.io/Portofolio/">
     <img src="https://img.shields.io/badge/Portfolio-devmid0.github.io%2FPortofolio-60A5FA?style=flat-square&labelColor=1A1A18" alt="Portfolio" />
   </a>
+  <a href="https://devmid0.github.io/Portofolio/Ahmed_Elalfy_CV.pdf">
+    <img src="https://img.shields.io/badge/Resume_PDF-Download_1--Page_CV-FBBF24?style=flat-square&labelColor=1A1A18" alt="Resume PDF" />
+  </a>
   <a href="https://play.google.com/store/apps/details?id=com.devmido.mehrab">
-    <img src="https://img.shields.io/badge/Google_Play-Mehrab_(100%2B_installs)-34D399?style=flat-square&labelColor=1A1A18" alt="Mehrab on Google Play" />
+    <img src="https://img.shields.io/badge/Google_Play-Mehrab_(100%2B)-34D399?style=flat-square&labelColor=1A1A18" alt="Mehrab on Google Play" />
   </a>
   <a href="mailto:devmido000@gmail.com">
     <img src="https://img.shields.io/badge/Email-devmido000%40gmail.com-F4F3EF?style=flat-square&labelColor=1A1A18" alt="Email" />
@@ -31,13 +34,16 @@
 
 ### Projects & Links
 
-| Product | Stack & Architecture | Links |
+| Product | Summary & Stack | Links |
 | :--- | :--- | :--- |
-| **Interactive CV & Portfolio** | Vanilla ES6+, HTML5, CSS3, IndexedDB, Web Audio, PWA | [devmid0.github.io/Portofolio](https://devmid0.github.io/Portofolio/) · [Repo](https://github.com/devmid0/Portofolio) |
-| **Mehrab — Quran & Islamic Companion** | Hybrid Android WebView (~110 MB offline Mushaf, tafsir, reciters, adhan) · Free, zero ads, **100+ installs** | [Google Play](https://play.google.com/store/apps/details?id=com.devmido.mehrab) · [Repo](https://github.com/devmid0/Mehrab) |
-| **Sadqa Bot — Auto Publisher** | GitHub Actions video rendering + Meta Graph API (112-post rolling 28-day queue) | Production Pipeline |
-| **Tarteeb — Local Dashboard** | Offline-first task & habit tracking built on `IndexedDB` | [Repo](https://github.com/devmid0/Tarteeb) · [Live Demo](https://devmid0.github.io/Portofolio/#lab-section) |
-| **Fitnessawy — Workout Tracker** | Responsive custom training splits packaged as an Android test build | [Repo](https://github.com/devmid0/Fitnessawy) · [Live Demo](https://devmid0.github.io/Portofolio/#lab-section) |
+| **Mehrab** | Offline Quran reader (110 MB), tafsir, reciters, prayer times & adhan alerts. Free, no ads, **100+ installs**. | [Google Play](https://play.google.com/store/apps/details?id=com.devmido.mehrab) · [Repo](https://github.com/devmid0/Mehrab) |
+| **CenterPro** | Educational center management SaaS with branded dashboards, student portals, QR attendance, payments & payroll. | Node.js · Cloudflare Workers · SQLite |
+| **Nabd360 CRM** | Multi-company CRM, fast POS invoicing, inventory, profit reports & InstaPay/Vodafone Cash (25 passing tests). | [Live Demo](https://devmid0.github.io/Portofolio/#lab-section) |
+| **Masroufy** | Multi-wallet personal finance PWA with budgets, safe daily limit, savings goals & Supabase cloud sync. | [Live Demo](https://devmid0.github.io/Portofolio/#lab-section) |
+| **DevA&A Platform** | Bilingual agency website with consultation booking, paired with a PIN-protected executive studio dashboard. | [Live Demo](https://devmid0.github.io/Portofolio/#lab-section) |
+| **Sadqa Bot** | Automated Quran verse video publisher maintaining a rolling 28-day queue of 112 Facebook posts. | GitHub Actions · Graph API |
+| **Tarteeb** | Offline daily task & habit dashboard backed by browser IndexedDB storage. | [Repo](https://github.com/devmid0/Tarteeb) · [Live Demo](https://devmid0.github.io/Portofolio/#lab-section) |
+| **Fitnessawy** | Responsive workout routine tracker packaged into an Android test build. | [Repo](https://github.com/devmid0/Fitnessawy) · [Live Demo](https://devmid0.github.io/Portofolio/#lab-section) |
 
 <br />
 
