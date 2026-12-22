@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://devmid0.github.io/Portofolio/">
+  <a href="https://devmid0.github.io/Portfolio/">
     <img src="./assets/hero-banner.svg" alt="Ahmed Elalfy (devmid0) — Web & Android Developer" width="100%" />
   </a>
 </div>
@@ -7,10 +7,10 @@
 <br />
 
 <div align="center">
-  <a href="https://devmid0.github.io/Portofolio/">
-    <img src="https://img.shields.io/badge/Portfolio-devmid0.github.io%2FPortofolio-60A5FA?style=flat-square&labelColor=1A1A18" alt="Portfolio" />
+  <a href="https://devmid0.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-devmid0.github.io%2FPortfolio-60A5FA?style=flat-square&labelColor=1A1A18" alt="Portfolio" />
   </a>
-  <a href="https://devmid0.github.io/Portofolio/Ahmed_Elalfy_CV.pdf">
+  <a href="https://devmid0.github.io/Portfolio/Ahmed_Elalfy_CV.pdf">
     <img src="https://img.shields.io/badge/Resume_PDF-Download_1--Page_CV-FBBF24?style=flat-square&labelColor=1A1A18" alt="Resume PDF" />
   </a>
   <a href="https://play.google.com/store/apps/details?id=com.devmido.mehrab">
@@ -38,12 +38,12 @@
 | :--- | :--- | :--- |
 | **Mehrab** | Offline Quran reader (110 MB), tafsir, reciters, prayer times & adhan alerts. Free, no ads, **100+ installs**. | [Google Play](https://play.google.com/store/apps/details?id=com.devmido.mehrab) · [Repo](https://github.com/devmid0/Mehrab) |
 | **CenterPro** | Educational center management SaaS with branded dashboards, student portals, QR attendance, payments & payroll. | Node.js · Cloudflare Workers · SQLite |
-| **Nabd360 CRM** | Multi-company CRM, fast POS invoicing, inventory, profit reports & InstaPay/Vodafone Cash (25 passing tests). | [Live Demo](https://devmid0.github.io/Portofolio/#lab-section) |
-| **Masroufy** | Multi-wallet personal finance PWA with budgets, safe daily limit, savings goals & Supabase cloud sync. | [Live Demo](https://devmid0.github.io/Portofolio/#lab-section) |
-| **DevA&A Platform** | Bilingual agency website with consultation booking, paired with a PIN-protected executive studio dashboard. | [Live Demo](https://devmid0.github.io/Portofolio/#lab-section) |
+| **Nabd360 CRM** | Multi-company CRM, fast POS invoicing, inventory, profit reports & InstaPay/Vodafone Cash (25 passing tests). | [Live Demo](https://devmid0.github.io/Portfolio/#lab-section) |
+| **Masroufy** | Multi-wallet personal finance PWA with budgets, safe daily limit, savings goals & Supabase cloud sync. | [Live Demo](https://devmid0.github.io/Portfolio/#lab-section) |
+| **DevA&A Platform** | Bilingual agency website with consultation booking, paired with a PIN-protected executive studio dashboard. | [Live Demo](https://devmid0.github.io/Portfolio/#lab-section) |
 | **Sadqa Bot** | Automated Quran verse video publisher maintaining a rolling 28-day queue of 112 Facebook posts. | GitHub Actions · Graph API |
-| **Tarteeb** | Offline daily task & habit dashboard backed by browser IndexedDB storage. | [Repo](https://github.com/devmid0/Tarteeb) · [Live Demo](https://devmid0.github.io/Portofolio/#lab-section) |
-| **Fitnessawy** | Responsive workout routine tracker packaged into an Android test build. | [Repo](https://github.com/devmid0/Fitnessawy) · [Live Demo](https://devmid0.github.io/Portofolio/#lab-section) |
+| **Tarteeb** | Offline daily task & habit dashboard backed by browser IndexedDB storage. | [Repo](https://github.com/devmid0/Tarteeb) · [Live Demo](https://devmid0.github.io/Portfolio/#lab-section) |
+| **Fitnessawy** | Responsive workout routine tracker packaged into an Android test build. | [Repo](https://github.com/devmid0/Fitnessawy) · [Live Demo](https://devmid0.github.io/Portfolio/#lab-section) |
 
 <br />
 
@@ -54,7 +54,7 @@
 <br />
 
 <div align="center">
-  <a href="https://devmid0.github.io/Portofolio/">
+  <a href="https://devmid0.github.io/Portfolio/">
     <img src="./assets/recruiter-cta.svg" alt="Open Interactive Portfolio" width="100%" />
   </a>
 </div>
